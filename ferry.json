@@ -1,0 +1,18 @@
+{
+  "ports": "owen-it/laravel-auditing",
+  "parity": "partial",
+  "missing": [
+    "transitionTo (restoring a model's attributes from an audit)",
+    "Auditing restored and retrieved events",
+    "Strict mode ($hidden and $visible)",
+    "Queued audits (queue.enable)",
+    "Custom audit drivers",
+    "Custom audit model or table name",
+    "Auditing event that can cancel an audit",
+    "audit:install, make:audit-driver and make:audit-resolver commands",
+    "Pivot audit helpers (auditAttach, auditDetach, auditSync)",
+    "User attributes (user_*) in audit metadata",
+    "Resolving the auditing user from several guards (web and api)",
+    "Casting audited values back through the model when reading audits"
+  ]
+}
